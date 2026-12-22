@@ -9,6 +9,7 @@ export type Product = {
   gsm: string;
   fit: string;
   label?: string;
+  originalPrice?: number;
 };
 
 export const products: Product[] = [
@@ -25,6 +26,7 @@ export const products: Product[] = [
     gsm: "240 GSM",
     fit: "Relaxed drop-shoulder — Size L only",
     label: "BESTSELLER",
+    originalPrice: 1699,
   },
   {
     id: "nightfall-hoodie",
@@ -39,6 +41,7 @@ export const products: Product[] = [
     gsm: "360 GSM",
     fit: "Oversized fleece fit — Size L only",
     label: "LIMITED DROP",
+    originalPrice: 2699,
   },
   {
     id: "after-hours-tee",
@@ -52,6 +55,7 @@ export const products: Product[] = [
     fabric: "100% cotton · 220 GSM · screen-printed graphic",
     gsm: "220 GSM",
     fit: "Relaxed drop-shoulder — Size L only",
+    originalPrice: 1699,
   },
   {
     id: "redline-crewneck",
@@ -65,6 +69,7 @@ export const products: Product[] = [
     fabric: "Cotton-blend fleece · 320 GSM · brushed inner face",
     gsm: "320 GSM",
     fit: "Relaxed crewneck fit — Size L only",
+    originalPrice: 2399,
   },
   {
     id: "shadow-essential-tee",
@@ -78,5 +83,6 @@ export const products: Product[] = [
     fabric: "100% cotton · 200 GSM · pre-shrunk for shape retention",
     gsm: "200 GSM",
     fit: "Relaxed drop-shoulder — Size L only",
+    originalPrice: 1699,
   },
 ];

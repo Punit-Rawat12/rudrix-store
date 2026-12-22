@@ -7,7 +7,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "RUDRIX — Clothing In",
-  description: "Dark streetwear. Limited run. Shop the RUDRIX Drop 01 collection.",
+  description: "Light streetwear storefront. Limited run. Shop the RUDRIX Drop 01 collection.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

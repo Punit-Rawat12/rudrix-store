@@ -3,18 +3,23 @@ import { Logo } from "@/components/logo";
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/[0.08] bg-[#080808]">
-      <div className="mx-auto flex max-w-[1500px] flex-col gap-5 px-5 py-9 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-12">
-        <Logo className="h-12 w-[100px]" />
-        <p className="text-xs tracking-wide text-zinc-500">
-          CLOTHING IN. MADE FOR THE UNMOVED.
-        </p>
-        <div className="flex gap-5 text-xs text-zinc-400">
-          <Link href="/about" className="transition hover:text-white">Shipping & returns</Link>
-          <Link href="/orders" className="transition hover:text-white">Track order</Link>
+    <footer className="footer">
+      <div className="mx-auto grid max-w-[1500px] grid-cols-2 gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[1.7fr_repeat(4,1fr)] lg:px-12">
+        <div className="col-span-2 lg:col-span-1">
+          <Logo className="h-14 w-[120px]" />
+          <p className="footer-tagline">Heavyweight. Relentless.</p>
+          <p className="footer-newsletter-label">JOIN THE DROP LIST</p>
+          <form className="newsletter">
+            <input type="email" aria-label="Email address" placeholder="Email address" />
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
         </div>
-        <p className="text-xs text-zinc-600">© 2026 RUDRIX. Demo storefront.</p>
+        <div className="footer-links"><b>SHOP</b><Link href="/collection">Drop 01</Link><Link href="/collection">All Products</Link></div>
+        <div className="footer-links"><b>ABOUT</b><Link href="/about">Our Story</Link></div>
+        <div className="footer-links"><b>HELP</b><Link href="/orders">Track My Order</Link><Link href="/about">Returns</Link><a href="https://wa.me/919876543210">Contact</a></div>
+        <div className="footer-links"><b>LEGAL</b><Link href="/about">Privacy</Link><Link href="/about">Terms</Link><Link href="/about">Refunds</Link></div>
       </div>
+      <div className="footer-bottom">RUDRIX® • INDIA • © 2026 RUDRIX CLOTHING IN</div>
     </footer>
   );
 }

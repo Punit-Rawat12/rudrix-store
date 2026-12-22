@@ -46,6 +46,14 @@ export function CartDrawer() {
               ))}
             </div>
             <div className="border-t border-line px-5 py-5 sm:px-7">
+              <div className="flex justify-between text-xs text-zinc-500">
+                <span>Original value</span>
+                <span>₹{(subtotal + Math.round(subtotal * 0.25)).toLocaleString("en-IN")}</span>
+              </div>
+              <div className="mt-2 flex justify-between text-xs text-red-400">
+                <span>Drop discount (25%)</span>
+                <span>−₹{Math.round(subtotal * 0.25).toLocaleString("en-IN")}</span>
+              </div>
               <div className="flex justify-between text-sm">
                 <span className="text-zinc-400">Subtotal</span>
                 <span className="font-medium text-white">₹{subtotal.toLocaleString("en-IN")}</span>
