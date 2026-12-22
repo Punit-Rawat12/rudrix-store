@@ -101,9 +101,9 @@ export default function CheckoutPage() {
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
       <Link href="/collection" className="mb-6 inline-flex items-center gap-2 text-xs text-zinc-500 hover:text-white"><ArrowLeft size={14} /> Back to collection</Link>
       <div className="mb-8">
-        <p className="eyebrow">DEMO CHECKOUT</p>
+        <p className="eyebrow">PREPAID ORDERS ONLY</p>
         <h1 className="section-heading mt-2 text-4xl">Finish your order.</h1>
-        <p className="mt-2 text-xs text-zinc-500">Secure checkout simulation — no real payment will be taken.</p>
+        <p className="mt-2 text-xs text-zinc-500">20% OFF ON PREPAID ORDERS — secure checkout simulation.</p>
       </div>
       <div className="grid gap-8 lg:grid-cols-[1fr_360px] lg:gap-12">
         <form onSubmit={pay} className="space-y-7">
@@ -147,7 +147,8 @@ export default function CheckoutPage() {
             ))}
           </div>
           <div className="mt-5 space-y-2 border-t border-line pt-4 text-xs">
-            <div className="flex justify-between text-zinc-500"><span>Subtotal</span><span>₹{subtotal.toLocaleString("en-IN")}</span></div>
+            <div className="flex justify-between text-zinc-500"><span>Original value</span><span>₹{Math.round(subtotal / 0.8).toLocaleString("en-IN")}</span></div>
+            <div className="flex justify-between text-red-400"><span>Prepaid discount (20%)</span><span>−₹{(Math.round(subtotal / 0.8) - subtotal).toLocaleString("en-IN")}</span></div>
             <div className="flex justify-between text-zinc-500"><span>Shipping</span><span>Calculated at launch</span></div>
             <div className="mt-3 flex justify-between border-t border-line pt-4 text-sm font-semibold text-white"><span>Total payable</span><span>₹{subtotal.toLocaleString("en-IN")}</span></div>
           </div>

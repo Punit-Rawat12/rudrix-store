@@ -22,7 +22,7 @@ export function Navbar() {
 
   return (
     <>
-    <div className="announcement-strip">DROP 01 IS HERE! GET 25% OFF ON PREPAID ORDERS <span>•</span> SIZE L ONLY</div>
+    <div className="announcement-strip">20% OFF ON PREPAID ORDERS <span>•</span> PREPAID ORDERS ONLY</div>
     <header className="sticky top-0 z-50 border-b border-white/10 bg-black/85 backdrop-blur-md">
       <div className="mx-auto flex h-[70px] max-w-[1500px] items-center justify-between px-5 sm:px-8 lg:px-12">
         <Link href="/" className="nav-wordmark" aria-label="RUDRIX home">

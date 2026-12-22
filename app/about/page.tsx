@@ -10,10 +10,10 @@ export default function AboutPage() {
           <p className="eyebrow">THE RUDRIX POINT OF VIEW</p>
           <h1 className="section-heading mt-4 text-4xl leading-tight sm:text-6xl">Clothing in.<br /><span className="text-zinc-500">Noise out.</span></h1>
           <p className="mt-6 max-w-xl text-sm leading-7 text-zinc-400">
-            RUDRIX is an independent streetwear label made for people who never needed permission to take up space. We believe the strongest statement is the one you wear your way: considered fits, heavyweight fabric, and a little edge in every detail.
+            RUDRIX draws its name from Shiv Rudraksha — reimagined through <em>Rudrax</em> — a symbol of raw strength, focus, and fearless presence.
           </p>
           <p className="mt-4 max-w-xl text-sm leading-7 text-zinc-400">
-            Drop 01 is our starting point — a limited collection of everyday uniforms built to outlast the moment. No mass noise. Just pieces that feel like you.
+            Born in Uttarakhand, the brand carries Himalayan grit and calm discipline into sharp, modern streetwear silhouettes. Drop 01 is built as an everyday uniform: heavyweight, limited, and made to move with intention.
           </p>
           <Link href="/collection" className="button-primary mt-7">Explore Drop 01 <ArrowUpRight size={15} /></Link>
         </div>

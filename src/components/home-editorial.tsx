@@ -2,36 +2,28 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { products } from "@/data/products";
 
-const marquee = "DROP 01 IS HERE! 25% OFF ON PREPAID • SIZE L ONLY • ";
+const marquee = "DROP 01 IS HERE! 20% OFF ON PREPAID ORDERS • ";
 
 export function HomeHero() {
   return (
-    <section className="relative min-h-[75vh] w-full overflow-hidden bg-neutral-950 text-white">
+    <section className="relative h-[78vh] w-full overflow-hidden bg-neutral-950 text-white md:h-[85vh]">
       <img
-        src={products[0].image}
-        alt=""
+        src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=92"
+        alt="RUDRIX editorial streetwear"
         aria-hidden="true"
         className="absolute inset-0 h-full w-full object-cover object-top"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" aria-hidden="true" />
       <motion.div
-        className="relative z-10 mx-auto flex h-full min-h-[75vh] w-full max-w-7xl flex-col items-start justify-end px-6 pb-12 text-left md:px-12 md:pb-16"
+        className="relative z-10 flex h-full flex-col items-start justify-end px-6 pb-14 text-left md:px-14"
         initial={{ opacity: 0, y: 18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
       >
-        <motion.p
-          className="mb-2 text-[11px] uppercase tracking-[0.25em] text-neutral-200"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.15 }}
-        >
-          DROP 01 • SIZE L ONLY
-        </motion.p>
         <motion.h1
-          className="mb-5 text-4xl font-bold uppercase leading-none tracking-tight text-white md:text-6xl"
+          className="hero-rudrix !text-white text-6xl font-bold uppercase leading-none tracking-[0.14em] drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)] md:text-8xl"
+          style={{ color: "#FFFFFF", opacity: 1 }}
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.25 }}
@@ -45,9 +37,9 @@ export function HomeHero() {
         >
           <Link
             href="/collection"
-            className="inline-flex items-center bg-white px-7 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-black transition hover:bg-neutral-200"
+            className="mt-5 inline-flex items-center gap-2 bg-white px-8 py-3.5 text-[11px] font-semibold uppercase tracking-[0.25em] !text-black shadow-md transition hover:bg-neutral-100"
           >
-            SHOP NOW
+            SHOP NOW <span aria-hidden="true">→</span>
           </Link>
         </motion.div>
       </motion.div>

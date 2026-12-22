@@ -32,7 +32,6 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
           </Link>
           <span className="product-number">{String(index + 1).padStart(2, "0")}</span>
           {product.label && <span className="product-label">{product.label}</span>}
-          <span className="product-size-float">SIZE L ONLY</span>
           <button type="button" className="image-view" onClick={() => setModalOpen(true)}>
             <ArrowUpRight size={14} /> QUICK VIEW
           </button>
@@ -49,7 +48,7 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
                 {product.name}
               </button>
             </div>
-            <div className="product-price-row">
+            <div className="product-price-row flex-nowrap items-center whitespace-nowrap">
               <strong>₹{product.price.toLocaleString("en-IN")}.00</strong>
               <del>₹{(product.originalPrice ?? product.price + 700).toLocaleString("en-IN")}.00</del>
               <span>{Math.round((1 - product.price / (product.originalPrice ?? product.price + 700)) * 100)}% OFF</span>

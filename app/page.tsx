@@ -11,19 +11,14 @@ const collections = [
     image: "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=85",
   },
   {
-    name: "OVERSIZED TEES",
+    name: "MEN'S COLLECTION",
     href: "/collection",
     image: "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=85",
   },
   {
-    name: "HOODIES",
+    name: "WOMEN'S COLLECTION",
     href: "/collection",
     image: "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=900&q=85",
-  },
-  {
-    name: "LIMITED RUN",
-    href: "/collection",
-    image: "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=85",
   },
 ];
 
@@ -89,14 +84,14 @@ export default function HomePage() {
 
       <section className="promo-strip mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
         {[
-          ["UP TO 40% OFF", "DROP 01"],
-          ["FLAT 25% PREPAID", "TEES"],
-          ["LIMITED STOCK", "SIZE L ONLY"],
+          ["UP TO 40% OFF", "DROP 01", "SHOP NOW"],
+          ["PREPAID 20% OFF", "BESTSELLER HOODIE", "SHOP NOW"],
+          ["SHOP NOW →", "LIMITED EDITION", "SHOP NOW"],
         ].map(([offer, title]) => (
           <Link href="/collection" className="promo-card" key={title}>
             <p>{offer}</p>
             <h3>{title}</h3>
-            <span>SHOP NOW <ArrowRight size={12} /></span>
+            <span>{title === "LIMITED EDITION" ? "SHOP NOW →" : "SHOP NOW"} <ArrowRight size={12} /></span>
           </Link>
         ))}
       </section>

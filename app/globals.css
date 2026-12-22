@@ -35,6 +35,11 @@ a { text-decoration: none; }
 .brand-logo.logo-fallback .logo-wordmark { display: inline; }
 .brand-logo.logo-fallback img { display: none; }
 .font-display { font-family: Cinzel, Georgia, serif; }
+.hero-rudrix {
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+  font-family: Cinzel, Georgia, serif;
+}
 
 .nav-link {
   position: relative;
@@ -385,7 +390,7 @@ body::after {
 @media (min-width: 900px) {
   .editorial-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
   .collection-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .collection-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .collection-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .product-detail { grid-template-columns: minmax(0, 1.08fr) minmax(380px, .92fr); }
   .product-detail-image { min-height: 680px; }
   .product-detail-copy { display: flex; flex-direction: column; justify-content: center; padding: 48px; }
@@ -436,7 +441,7 @@ body::after {
 .product-category { color:#77777f; font-size:8px; font-weight:700; letter-spacing:.13em; }
 .product-title-row { min-height:38px; margin-top:5px; }
 .product-title { max-width:100%; color:#efeff1!important; font-size:12px!important; font-weight:700; line-height:1.25; text-transform:uppercase; }
-.product-price-row { display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin-top:5px; }
+.product-price-row { display:flex; flex-wrap:nowrap; align-items:center; gap:5px; margin-top:5px; white-space:nowrap; }
 .product-price-row strong { color:#f4f4f5; font-size:12px; }
 .product-price-row del { color:#707078; font-size:9px; }
 .product-price-row span { border-radius:2px; background:#a11924; padding:3px 5px; color:white; font-size:7px; font-weight:800; }
@@ -489,7 +494,7 @@ body::after {
 .footer-links a:hover { color:white; }
 .footer-bottom { border-top:1px solid rgba(255,255,255,.07);padding:16px 20px;color:#66666d;font-size:8px;letter-spacing:.12em;text-align:center; }
 @media (min-width:640px) {
-  .collection-tiles { grid-template-columns:repeat(4,minmax(0,1fr));gap:12px; }
+  .collection-tiles { grid-template-columns:repeat(3,minmax(0,1fr));gap:12px; }
   .collection-tile { aspect-ratio:3/4; }
   .editorial-grid { grid-template-columns:repeat(5,minmax(0,1fr));gap:12px; }
   .featured-grid { grid-template-columns:repeat(4,minmax(0,1fr));gap:12px; }

@@ -24,7 +24,6 @@ export default function CollectionPage() {
             <h1 className="section-heading text-4xl sm:text-5xl">The archive.</h1>
             <p className="mt-3 max-w-lg text-sm leading-6 text-zinc-500">Five considered silhouettes. One limited release. Nothing made to blend in.</p>
           </div>
-          <span className="size-pill">ALL PIECES · SIZE L ONLY</span>
         </div>
       </div>
       <div className="collection-toolbar">
@@ -45,7 +44,6 @@ export default function CollectionPage() {
       <div className="editorial-grid collection-grid">
         {filteredProducts.map((product, index) => <ProductCard key={product.id} product={product} index={index} />)}
       </div>
-      <p className="mt-8 border-l border-red-800/60 pl-4 text-xs text-zinc-500">Every piece in Drop 01 is currently available in Large (L) only.</p>
     </div>
   );
 }
